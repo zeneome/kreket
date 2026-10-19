@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Nix dev shell
+shell.nix
+
+# Agent instructions
+AGENTS.md
+
+# Data scripts
+get_wpl.py
+get_ipl.py
